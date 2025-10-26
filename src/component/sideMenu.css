@@ -1,0 +1,117 @@
+.sideMenu {
+  width: 20%;
+  height: 100%;
+  padding: 25px;
+  background: var(--bgColor);
+  bottom: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 30px;
+  box-shadow: -5px -5px 15px rgba(225, 225, 255, 0.1),
+    5px 5px 15px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  transition: 1s;
+}
+
+.sideMenu .logo {
+  font-family: "Bauhaus 93";
+  position: relative;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  color: #fff;
+  font-size: 2.7em;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-shadow: uppercase;
+}
+
+.sideMenu .nav {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  gap: 9px;
+}
+
+.sideMenu .nav li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.4em;
+  letter-spacing: 1px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  transition: 0.5s;
+  background: var(--bgColor);
+  border-radius: 20px;
+  padding: 8px 20px;
+  width: 100%;
+  transition: 0.5sec;
+}
+
+.sideMenu .nav li a:hover,
+.sideMenu .nav li a.active {
+  box-shadow: -5px -5px 15px rgba(225, 225, 255, 0.1),
+    5px 5px 15px rgba(0, 0, 0, 0.35);
+  font-size: 1.6em;
+}
+
+.sideMenu .social {
+  position: absolute;
+  bottom: 50px;
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 25px;
+  transition: 0.5s;
+}
+
+.sideMenu .social li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.5em;
+  transition: 0.7s;
+  letter-spacing: 2px;
+  align-items: center;
+}
+
+.sideMenu .social li a:hover {
+  color: var(--second);
+}
+
+.sideMenu .social li .share {
+  padding: 10px;
+  width: 25px;
+  height: 25px;
+  transition: 0.3s;
+}
+
+.sideMenu .social li .share:hover {
+  color: var(--primary);
+  border-radius: 50%;
+  box-shadow: -5px -5px 15px rgba(225, 225, 255, 0.1),
+    5px 5px 15px rgba(0, 0, 0, 0.35);
+}
+
+.sideMenu.active {
+  width: 7%;
+  transition: 1s;
+  overflow: hidden;
+  align-items: center;
+}
+
+.sideMenu.active .brand,
+.sideMenu.active .navName {
+  display: none;
+}
+.sideMenu.active .nav li a {
+  font-size: 1.5em;
+}
+
+.sideMenu.active .social {
+  padding: 0;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

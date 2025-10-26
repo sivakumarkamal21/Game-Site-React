@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@200..400&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #0d171f;
+  --second: #0998a8;
+  --bgColor: rgb(135, 185, 217);
+}
+
+h1,
+h2,
+h3,
+p {
+  color: white;
+}
+
+body {
+  position: relative;
+  background: var(--bgColor);
+  font-family: "Fredoka", sans-serif;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+}
